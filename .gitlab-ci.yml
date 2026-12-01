@@ -380,8 +380,7 @@ libvlc-macos-aarch64:
     extends: .libvlc-macos-common
     variables: *variables-macos-aarch64
     tags:
-        - monterey
-        - macos-m1
+        - macos-xcode26
 
 # unity plugin mac
 
@@ -427,8 +426,7 @@ unity-plugin-macos-aarch64:
         - libvlc-macos-aarch64
     variables: *variables-macos-aarch64
     tags:
-        - monterey
-        - macos-m1
+        - macos-xcode26
 
 unity-plugin-macos-aarch64-trial:
     extends: .unity-plugin-macos-common
@@ -437,8 +435,7 @@ unity-plugin-macos-aarch64-trial:
     variables:
       <<: [*variables-macos-aarch64, *variables-trial]
     tags:
-        - monterey
-        - macos-m1
+        - macos-xcode26
 
 # libvlc iOS
 
